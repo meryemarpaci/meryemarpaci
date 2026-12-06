@@ -1,18 +1,74 @@
-# 💫 About Me:
-I'm Meryem. I'm working on Machine Learning - Deep Learning, Data Science, R&D, Cyber Security. I am sharing my projects here.
+<div align="center">
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1E3A8A,100:3B82F6&height=130&section=header" alt="" />
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/meryemarpaci) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/meryem-arpaci/) 
+# Meryem Arpacı
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=meryemarpaci&theme=radical&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=meryemarpaci&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=meryemarpaci&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<a href="https://github.com/meryemarpaci">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=AI+Research+%26+Engineering;Deep+Learning+%26+Neural+Architectures;Agentic+AI+%26+Autonomous+Systems;Building+the+Next+Generation+of+AI" alt="AI Research and Engineering" />
+</a>
+
+<p>
+  <a href="https://www.linkedin.com/in/meryem-arpaci/">
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/meryemarpaci">
+    <img src="https://img.shields.io/badge/GITHUB-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
+
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=meryemarpaci&icon=2&color=10)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## About Me
+
+I'm an AI researcher, developer, and technology entrepreneur with a background in Artificial Intelligence and Data Engineering.
+
+My work focuses on developing intelligent systems, exploring novel AI architectures, and translating research into real-world applications.
+
+I'm particularly interested in how artificial intelligence can learn, reason, adapt, and operate autonomously — with an emphasis on efficient and scalable AI systems.
+
+## Research & Engineering
+
+**Agentic Intelligence**  
+Large Language Models · Autonomous & Multi-Agent Systems · Reinforcement Learning · Model Context Protocol
+
+**Deep Learning**  
+Computer Vision · Vision Transformers · Neural Architectures · Adaptive Computation
+
+**Intelligent Data Systems**  
+Large-Scale Data Engineering · Retrieval-Augmented Generation · Vector Search & Databases · Knowledge Representation
+
+**AI Infrastructure**  
+GPU Computing · Model Optimization · Efficient Inference · Scalable AI Architectures
+
+## Technical Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,cpp,docker,linux,fastapi,gcp,git&theme=dark&perline=10" alt="Technology stack"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Hugging%20Face-161B22?style=flat-square&logo=huggingface&logoColor=FFD21E" />
+<img src="https://img.shields.io/badge/CUDA-161B22?style=flat-square&logo=nvidia&logoColor=76B900" />
+<img src="https://img.shields.io/badge/Qdrant-161B22?style=flat-square" />
+<img src="https://img.shields.io/badge/SQL-161B22?style=flat-square" />
+<img src="https://img.shields.io/badge/MCP-161B22?style=flat-square" />
+<img src="https://img.shields.io/badge/RAG-161B22?style=flat-square" />
+
+</div>
+
+## GitHub Activity
+
+<div align="center">
+
+<img width="100%" src="./profile/activity-graph.svg" alt="GitHub contribution graph" />
+
+<img width="49%" src="./profile/stats.svg" alt="GitHub statistics" />
+<img width="49%" src="https://streak-stats.demolab.com?user=meryemarpaci&theme=github-dark-blue&hide_border=true&background=0D1117" alt="GitHub streak" />
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1E3A8A,100:3B82F6&height=120&section=footer" alt="" />

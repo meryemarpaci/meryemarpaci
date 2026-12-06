@@ -31,10 +31,26 @@ I'm particularly interested in how artificial intelligence can learn, reason, ad
 
 ## Research & Engineering
 
-**Agentic Intelligence** — Large Language Models · Autonomous & Multi-Agent Systems · Reinforcement Learning · Model Context Protocol  
-**Deep Learning** — Computer Vision · Vision Transformers · Neural Architectures · Adaptive Computation  
-**Intelligent Data Systems** — Large-Scale Data Engineering · Retrieval-Augmented Generation · Vector Search & Databases · Knowledge Representation  
-**AI Infrastructure** — GPU Computing · Model Optimization · Efficient Inference · Scalable AI Architectures
+- **Agentic Intelligence**
+  - Large Language Models
+  - Autonomous & Multi-Agent Systems
+  - Reinforcement Learning
+  - Model Context Protocol
+- **Deep Learning**
+  - Computer Vision
+  - Vision Transformers
+  - Neural Architectures
+  - Adaptive Computation
+- **Intelligent Data Systems**
+  - Large-Scale Data Engineering
+  - Retrieval-Augmented Generation
+  - Vector Search & Databases
+  - Knowledge Representation
+- **AI Infrastructure**
+  - GPU Computing
+  - Model Optimization
+  - Efficient Inference
+  - Scalable AI Architectures
 
 ## Technical Stack
 

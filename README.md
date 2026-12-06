@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1E3A8A,100:3B82F6&height=130&section=header" alt="" />
+<img width="100%" src="./profile/neural-banner.svg" alt="Neural architecture — AI research" />
 
 # Meryem Arpacı
 
@@ -31,17 +31,10 @@ I'm particularly interested in how artificial intelligence can learn, reason, ad
 
 ## Research & Engineering
 
-**Agentic Intelligence**  
-Large Language Models · Autonomous & Multi-Agent Systems · Reinforcement Learning · Model Context Protocol
-
-**Deep Learning**  
-Computer Vision · Vision Transformers · Neural Architectures · Adaptive Computation
-
-**Intelligent Data Systems**  
-Large-Scale Data Engineering · Retrieval-Augmented Generation · Vector Search & Databases · Knowledge Representation
-
-**AI Infrastructure**  
-GPU Computing · Model Optimization · Efficient Inference · Scalable AI Architectures
+**Agentic Intelligence** — Large Language Models · Autonomous & Multi-Agent Systems · Reinforcement Learning · Model Context Protocol  
+**Deep Learning** — Computer Vision · Vision Transformers · Neural Architectures · Adaptive Computation  
+**Intelligent Data Systems** — Large-Scale Data Engineering · Retrieval-Augmented Generation · Vector Search & Databases · Knowledge Representation  
+**AI Infrastructure** — GPU Computing · Model Optimization · Efficient Inference · Scalable AI Architectures
 
 ## Technical Stack
 
